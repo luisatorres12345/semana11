@@ -1,0 +1,57 @@
+INTERFAZ BÁSICA - PLATAFORMA COMUNITARIA
+========================================
+
+DESCRIPCIÓN GENERAL
+
+La interfaz sería simple, clara y orientada a facilitar la participación ciudadana. Se dividiría en
+las siguientes secciones principales:
+
+
+1. SECCIÓN DE NAVEGACIÓN (Header)
+
+- Logo o nombre de la plataforma
+- Botón "Inicio"
+- Botón "Ver Causas"
+- Botón "Mi Perfil" (solo si está autenticado)
+- Botón "Cerrar Sesión" (solo si está autenticado)
+- Botón "Registrarse" o "Iniciar Sesión" (si no está autenticado)
+
+
+2. FORMULARIO PARA CREAR UNA CAUSA
+
+- Campo de texto para "Título de la causa"
+- Campo de área de texto para "Descripción detallada"
+- Campo de selección para "Categoría" (Salud, Educación, Ambiente, Otros)
+- Botón "Crear Causa"
+- Este formulario solo es visible para usuarios autenticados
+
+
+3. LISTA DE CAUSAS DISPONIBLES
+
+Cada causa se muestra en una tarjeta (card) con:
+- Título de la causa
+- Descripción resumida (primeras líneas)
+- Nombre del usuario que creó la causa (no datos personales)
+- Fecha de creación (formateada)
+- Contador de apoyos que muestra "X personas apoyan esta causa"
+- Botón "Apoyar Causa" (solo para usuarios autenticados)
+- Botón "Ver Detalles" que abre la causa completa
+
+
+4. VISTA DETALLADA DE UNA CAUSA
+
+- Título y descripción completa
+- Creador de la causa
+- Fecha de creación
+- Total de apoyos
+- Lista de últimos comentarios (solo comentarios, no datos personales de quién apoyó)
+- Botón "Apoyar" con opción de agregar comentario (para usuarios autenticados)
+
+
+5. INFORMACIÓN IMPORTANTE
+
+- La interfaz es clara y sencilla, enfocada en la usabilidad
+- No se muestran documentos de identidad, teléfonos o direcciones de usuarios
+- Los datos sensibles están protegidos en la base de datos
+- Los botones de acción están disponibles solo para usuarios autenticados
+- La plataforma respeta la privacidad de la comunidad

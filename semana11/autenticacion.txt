@@ -1,0 +1,25 @@
+AUTENTICACIÓN EN LA PLATAFORMA COMUNITARIA
+==========================================
+
+¿QUÉ ES EL LOGIN EN UNA APLICACIÓN?
+
+El login permite identificar a un usuario antes de darle acceso a ciertas funciones. Cuando un usuario
+ingresa sus credenciales (email y contraseña), el sistema verifica que sean correctas en la base de datos
+y, si es válido, le concede acceso a funcionalidades restringidas como crear causas, apoyar iniciativas
+o ver su historial de participación.
+
+
+¿POR QUÉ ALGUNAS RUTAS DEBEN ESTAR PROTEGIDAS?
+
+Algunas rutas deben estar protegidas porque pueden contener información privada, registros internos o
+acciones que no deberían estar disponibles para cualquier persona. Por ejemplo, la ruta para crear una
+causa debe estar protegida para que solo usuarios registrados y autenticados puedan crearlas. De igual forma,
+ver el historial de apoyos de un usuario específico debe estar restringido solo a ese usuario o a administradores.
+
+
+¿QUÉ INFORMACIÓN NO DEBERÍA EXPONERSE PÚBLICAMENTE?
+
+No se deben exponer públicamente contraseñas, documentos de identidad, teléfonos, direcciones, correos electrónicos
+personales, tokens de autenticación, claves de API ni datos sensibles de la comunidad. Esta información debe ser
+protegida mediante encriptación y acceso restringido. Solo la información necesaria para el funcionamiento de la
+plataforma (como el nombre de usuario y resumen de participación) debe ser visible públicamente.
