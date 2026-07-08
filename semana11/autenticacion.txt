@@ -1,5 +1,4 @@
 AUTENTICACIÓN EN LA PLATAFORMA COMUNITARIA
-==========================================
 
 ¿QUÉ ES EL LOGIN EN UNA APLICACIÓN?
 

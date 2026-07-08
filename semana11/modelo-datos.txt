@@ -1,5 +1,4 @@
 MODELO DE DATOS - PLATAFORMA COMUNITARIA
-========================================
 
 Entidad: Causa
 
